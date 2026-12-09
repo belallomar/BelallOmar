@@ -18,4 +18,6 @@ AI & Machine Learning Engineer building applied ML systems, simulation-driven de
 
 ## Connect
 
-- Add your **LinkedIn**, **Email**, or **Portfolio** links here.
+-**[LinkedIn](https://www.linkedin.com/in/belall-omar-60b6a4237/)**.
+-**[Gmail](belallomar28@gmail.com)**
+
